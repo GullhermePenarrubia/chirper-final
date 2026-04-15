@@ -107,42 +107,27 @@
             </div>
         @endauth
 
-        {{-- Feed Title --}}
         <h3 class="text-2xl font-bold text-gray-900 mb-6">
             Chirps Recentes
         </h3>
 
-        {{-- Chirps Feed --}}
-        <div class="space-y-4">
-            {{-- Exemplo de Chirp (quando não há chirps) --}}
-            <div class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm text-center">
-                <div class="flex justify-center mb-4">
-                    <svg class="w-16 h-16 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
-                    </svg>
-                </div>
-                <p class="text-gray-500 text-lg">
-                    Nenhum chirp ainda. Seja o primeiro a chirpar!
-                </p>
-            </div>
 
-            {{-- Exemplo de Chirp (estrutura para quando houver dados) --}}
             <div class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm hover:shadow-md transition-shadow">
                 <div class="flex gap-4">
                     {{-- Avatar --}}
                     <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-pink-500 rounded-full flex-shrink-0 flex items-center justify-center">
-                        <span class="text-white font-bold text-lg">J</span>
+                        <span class="text-white font-bold text-lg">G</span>
                     </div>
 
                     {{-- Conteúdo --}}
                     <div class="flex-1 min-w-0">
                         <div class="flex items-baseline gap-2 mb-2">
-                            <h4 class="font-bold text-gray-900">João Silva</h4>
-                            <span class="text-sm text-gray-500">@joaosilva</span>
+                            <h4 class="font-bold text-gray-900">Guilherme Penarrubia</h4>
+                            <span class="text-sm text-gray-500">@GuilhermeP</span>
                             <span class="text-sm text-gray-400">• há 2 horas</span>
                         </div>
                         <p class="text-gray-700 mb-4">
-                            Que dia incrível! Acabei de descobrir o Chirper e estou adorando compartilhar meus pensamentos com a comunidade. 🎉
+                            Hello World! Exemplo 🙌😊😂🤣❤️😍👍😁💕😘👌😒
                         </p>
 
                         {{-- Ações --}}

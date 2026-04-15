@@ -10,6 +10,11 @@ use Illuminate\Support\Facades\Route;
 |--------------------------------------------------------------------------
 */
 
+Route::post('/', function (Request $request) {
+    // Lógica para processar o POST aqui
+    return response()->json(['status' => 'sucesso']);
+});
+
 Route::get('/', function () {
     return view('home');
 });

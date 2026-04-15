@@ -28,7 +28,6 @@
     </style>
 </head>
 <body class="min-h-screen bg-gray-50 flex items-center justify-center p-4">
-
     <div class="w-full max-w-md">
 
         {{-- Logo / Título --}}
@@ -47,9 +46,7 @@
 
                 {{-- Campo E-mail --}}
                 <div class="mb-5">
-                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1.5">
-                        E-mail
-                    </label>
+                    
                     <input
                         id="email"
                         type="email"
@@ -115,6 +112,9 @@
                 >
                     Entrar
                 </button>
+                <center>
+                    <a href="\" style="color: blue;">Voltar</a>
+                </center>
             </form>
 
         </div>
@@ -122,7 +122,7 @@
         {{-- Link para cadastro (futuro) --}}
         <p class="mt-6 text-center text-sm text-gray-500">
             Não tem uma conta?
-            <a href="#" class="font-medium text-indigo-600 hover:underline">Cadastre-se</a>
+            <a href="/register" class="font-medium text-indigo-600 hover:underline">Cadastre-se</a>
         </p>
 
     </div>

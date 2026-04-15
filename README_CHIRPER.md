@@ -167,17 +167,6 @@ chirper/
 ✅ Suporte a "Lembrar de mim"  
 ✅ Logout seguro  
 
-## 📝 Próximos passos (sugestões)
-
-- [ ] Implementar recuperação de senha
-- [ ] Adicionar página de cadastro (register)
-- [ ] Implementar verificação de e-mail
-- [ ] Adicionar autenticação com redes sociais
-- [ ] Implementar rate limiting para login
-- [ ] Adicionar testes automatizados
-- [ ] Configurar HTTPS em produção
-- [ ] Implementar 2FA (autenticação de dois fatores)
-
 ## 📚 Documentação útil
 
 - [Laravel Documentation](https://laravel.com/docs)
@@ -191,7 +180,7 @@ Este projeto é licenciado sob a licença MIT - veja o arquivo LICENSE para deta
 
 ## 👨‍💻 Autor
 
-Desenvolvido como parte do projeto Chirper.
+Guilherme Queiroz Peanrrubia
 
 ---
 

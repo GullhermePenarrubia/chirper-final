@@ -136,6 +136,9 @@
                 >
                     Cadastrar
                 </button>
+                <center>
+                    <a href="\" style="color: blue;">Voltar</a>
+                </center>
             </form>
 
         </div>
