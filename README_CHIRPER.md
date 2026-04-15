@@ -4,7 +4,7 @@ Uma página de login moderna e responsiva para o projeto **Chirper**, construíd
 
 ## 📋 O que foi feito
 
-Este projeto implementa uma página de login completa com os seguintes componentes:
+Este projeto implementa as páginas de **Login** e **Registro** completas com os seguintes componentes:
 
 ### 1. **Controller de Autenticação** (`app/Http/Controllers/Auth/LoginController.php`)
 
@@ -36,11 +36,13 @@ Uma interface de usuário moderna e profissional com:
 
 ### 3. **Rotas** (`routes/web.php`)
 
-Três rotas configuradas para o fluxo de autenticação:
+Cinco rotas configuradas para o fluxo de autenticação:
 
 ```php
-GET  /login       → Exibe o formulário (middleware: guest)
+GET  /login       → Exibe o formulário de login (middleware: guest)
 POST /login       → Processa o login (middleware: guest)
+GET  /register    → Exibe o formulário de registro (middleware: guest)
+POST /register    → Processa o registro (middleware: guest)
 POST /logout      → Encerra a sessão (middleware: auth)
 ```
 
@@ -156,7 +158,8 @@ chirper/
 ## 🔧 Recursos implementados
 
 ✅ Formulário de login com validação  
-✅ Autenticação com Laravel Auth  
+✅ Formulário de registro completo  
+✅ Autenticação e criação de usuários com Laravel Auth  
 ✅ Middleware de proteção (guest/auth)  
 ✅ Regeneração de sessão para segurança  
 ✅ Tratamento de erros com feedback visual  
