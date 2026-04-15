@@ -10,14 +10,22 @@
     <link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" rel="stylesheet" />
 
     <!-- Styles / Scripts -->
-    @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
-        @vite(['resources/css/app.css', 'resources/js/app.js'])
-    @else
-        <style>
-            *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-            body { font-family: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif; background-color: #f9fafb; }
-        </style>
-    @endif
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Instrument Sans', sans-serif; }
+        .bg-gray-50 { background-color: #f9fafb; }
+        .bg-white { background-color: #ffffff; }
+        .text-gray-900 { color: #111827; }
+        .text-gray-700 { color: #374151; }
+        .text-gray-500 { color: #6b7280; }
+        .border-gray-200 { border-color: #e5e7eb; }
+        .bg-indigo-600 { background-color: #4f46e5; }
+        .hover\:bg-indigo-700:hover { background-color: #4338ca; }
+        .rounded-2xl { border-radius: 1rem; }
+    </style>
+    <style>
+        body { font-family: 'Instrument Sans', sans-serif; }
+    </style>
 </head>
 <body class="min-h-screen bg-gray-50 flex items-center justify-center p-4">
 
